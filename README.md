@@ -30,7 +30,7 @@ tool_kg_builder/
 ### 1. 克隆或下载项目
 
 ```bash
-git clone https://github.com/yourname/tool_kg_builder.git
+git clone https://github.com/Eric0731x/tool-knowledge-graph-builder
 cd tool_kg_builder
 ```
 
@@ -189,16 +189,14 @@ MIT License — 免费用于个人或商业项目。
 
 ## 🙌 贡献
 
-欢迎提交 Issue 或 Pull Request！一起让这个小工具变得更强大！
+欢迎提交 Issue 或 Pull Request！
+一起让这个小工具变得更强大！
+联系方式：weiqing1818@qq.com
 
 ---
 
-> 项目作者：您的名字/团队名  
-> 最后更新：2025年4月  
-> 项目状态：✅ 生产可用 | 🚀 持续维护
+> 项目作者：Eric0731x
+> 最后更新：2025年9月  
+> 项目状态：✅ 生产可用 
 
 ---
-
-📋 **提示**：将此内容复制保存为项目根目录下的 `README.md`，即可在 GitHub、GitLab 或本地获得完美的项目说明页面！
-
-如需我帮您生成 Word/PDF 版本、添加 Logo、或适配企业模板，也可以告诉我！
