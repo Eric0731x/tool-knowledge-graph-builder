@@ -26,3 +26,129 @@ tools:
     outputs: ["Chi-zero-v valence molecular graph index"]
     source: "Python Package(rdkit)"
     needs_safety_check: false
+
+  - name: "EncodeSECFP"
+    description: "Generate the SECFP (Structural Extended Connectivity FingerPrint) for a given molecule."
+    inputs: ["SMILES"]
+    outputs: ["SECFP"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetBCUT"
+    description: "Compute the 2D BCUT descriptors for a given molecule, representing mass, Gasteiger charge, Crippen logP, and Crippen MR values."
+    inputs: ["SMILES"]
+    outputs: ["BCUT2D"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetAutocorrelation2D"
+    description: "Computes the 2D autocorrelation descriptors for a given molecule, capturing the spatial arrangement of atoms in the molecule."
+    inputs: ["SMILES"]
+    outputs: ["2D Autocorrelation descriptors"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetAutocorrelation3D"
+    description: "Computes the 3D autocorrelation descriptors for a given molecule, capturing the spatial arrangement of atoms in the molecule."
+    inputs: ["SMILES"]
+    outputs: ["3D Autocorrelation Descriptors"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetAsphericity"
+    description: "Calculate the asphericity descriptor for a molecule, which measures how much the molecule deviates from a perfectly spherical shape."
+    inputs: ["SMILES"]
+    outputs: ["Asphericity"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi0n"
+    description: "Calculate the chi^0 (chi-zero) cluster index, which represents a topological descriptor related to molecular branching."
+    inputs: ["SMILES"]
+    outputs: ["Chi-zero Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi1n"
+    description: "Calculate the chi^1 (chi-one) cluster index, which represents a topological descriptor related to molecular branching."
+    inputs: ["SMILES"]
+    outputs: ["Chi-one Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi1v"
+    description: "Calculate the Chi^1v (Chi-one-v) valence molecular graph index for a molecule, which is used to describe the topology of the molecule. It returns a float value."
+    inputs: ["SMILES"]
+    outputs: ["Chi-one-v valence molecular graph index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi2n"
+    description: "Calculate the chi^2 (chi-two) cluster index, which represents a topological descriptor related to molecular branching."
+    inputs: ["SMILES"]
+    outputs: ["Chi-two Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi2v"
+    description: "Calculate the Chi^2v (Chi-two-v) valence molecular graph index for a molecule, which is used to describe the topology of the molecule. It returns a float value."
+    inputs: ["SMILES"]
+    outputs: ["Chi-two-v valence molecular graph index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi3n"
+    description: "Calculate the chi^3 (chi-three) cluster index, which represents a topological descriptor related to molecular branching."
+    inputs: ["SMILES"]
+    outputs: ["Chi-three Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi3v"
+    description: "Calculate the Chi^3v (Chi-three-v) valence molecular graph index for a molecule, which is used to describe the topology of the molecule. It returns a float value."
+    inputs: ["SMILES"]
+    outputs: ["Chi-three-v Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi4n"
+    description: "Calculate the chi^4 (chi-four) cluster index, which represents a topological descriptor related to molecular branching."
+    inputs: ["SMILES"]
+    outputs: ["Chi-four Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetChi4v"
+    description: "Calculate the Chi^4v (Chi-four-v) valence molecular graph index for a molecule."
+    inputs: ["SMILES"]
+    outputs: ["Chi-four-v Cluster Index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetCoulombMat"
+    description: "Calculates the Coulomb matrix for a molecule, which represents the electrostatic interactions between atoms in the molecule."
+    inputs: ["SMILES"]
+    outputs: ["Coulomb matrix"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetCrippenDescriptors"
+    description: "Calculate the Wildman-Crippen logP and MR (molecular refractivity) values for a given molecule."
+    inputs: ["SMILES"]
+    outputs: ["Wildman-Crippen logp value and mr value"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetEEMCharges"
+    description: "Compute the EEM (Electronegativity Equalization Method) atomic partial charges for a given molecule using its atomic properties."
+    inputs: ["SMILES"]
+    outputs: ["EEM Charges"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
+
+  - name: "GetEccentricity"
+    description: "Calculate the eccentricity of a molecule, which is a measure of its shape."
+    inputs: ["SMILES"]
+    outputs: ["Eccentricity"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
