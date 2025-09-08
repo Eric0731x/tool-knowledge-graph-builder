@@ -1,0 +1,28 @@
+tools:
+  - name: "PredictDrugTargetInteraction"
+    description: "预测药物与靶点蛋白的相互作用"
+    inputs: ["SELFIES", "protein sequence"]
+    outputs: ["True or False"]
+    source: "AI Model"
+    needs_safety_check: false
+
+  - name: "GenerateMoleculeDescription"
+    description: "根据分子SELFIES生成自然语言描述"
+    inputs: ["SELFIES"]
+    outputs: ["Molecular description"]
+    source: "AI Model"
+    needs_safety_check: false
+
+  - name: "FetchProteinStructureFromPDBID"
+    description: "根据PDB ID从RCSB数据库获取蛋白质结构文件"
+    inputs: ["PDB ID"]
+    outputs: ["CIF file", "PDB file"]
+    source: "Web API"
+    needs_safety_check: true
+
+  - name: "GetChi0v"
+    description: "计算分子的Chi0v拓扑指数"
+    inputs: ["SMILES"]
+    outputs: ["Chi-zero-v valence molecular graph index"]
+    source: "Python Package(rdkit)"
+    needs_safety_check: false
